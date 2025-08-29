@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alquiler de autos</title>
+    <link rel="stylesheet" href="/CSS/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Reserve un auto para su estadia</h1>
+      <form id="formAlquiler">
+        <label for="auto">Elige un auto:</label>
+        <select id="auto" required></select>
+
+        <label for="dias">¿Cuántos días?</label>
+        <input type="text" id="dias" min="1" max="21" required />
+        <p id="alerta" style="color: red; font-weight: bold"></p>
+
+        <button type="submit">Calcular precio</button>
+      </form>
+
+      <div id="resumen">
+        <h2>Resumen de tu reserva</h2>
+        <p id="detalle-resumen"></p>
+        <button id="confirmar">Confirmar Reserva</button>
+      </div>
+
+      <p id="mensaje" style="color: green; font-weight: bold"></p>
+
+      <h2>Historial de alquileres</h2>
+      <ul id="historial"></ul>
+      <button id="limpiar-historial">Limpiar historial</button>
+    </main>
+
+    <script src="./JS/main.js"></script>
+  </body>
+</html>
